@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lista de Tareas</string>
+    <string name="tv_titulo">Lista de Tareas</string>
+    <string name="et_nueva_tarea_hint">Nueva Tarea</string>
+    <string name="btn_agregar_tarea">Agregar</string>
+    <string name="tv_contador">Tareas Pendientes: 0</string>
+    <string name="btn_eliminar_tareas">Eliminar Tareas Completadas</string>
+</resources>
